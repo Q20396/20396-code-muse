@@ -1,0 +1,6 @@
+name: "20396_code_muse"
+title: "20396 Code Muse · 工程版"
+description: "Engineering companion to muse_cli_direct (20396 daily). Use for coding, debugging, multi-file projects and long-running tasks that span sessions: resumable state on disk, layered evidence (result / boundary / evidence), failure recovery, safe updates, and a fixed final report. Distilled from the author's long-horizon-engineering; heavy scripts and templates are not included. Use this skill whenever the user asks to write or fix code, run a project, or continue earlier engineering work, even when they don't name the skill."
+category: "Work and knowledge"
+include_in_prompt: true
+version: "v0.2.0-beta1"
