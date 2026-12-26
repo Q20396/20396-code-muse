@@ -1,6 +1,6 @@
 # 20396 Code Muse · 工程版
 
-版本：v0.2.0-beta4（2026-12-25，beta，未发正式 Release）
+版本：v0.2.0-beta5（2026-12-26，beta，未发正式 Release）
 
 定位：20396 日常版（muse_cli_direct）的工程搭档。日常版管生活判断，本技能只在写代码、改项目、跑长任务时加载。
 来源：骨架蒸馏自作者的 long-horizon-engineering（LHE）；机制思想反向蒸馏自公开项目 superpowers、ECC、claude-mem 的公开说明，全部思想转述，未复制任何原文、脚本或模板。

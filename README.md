@@ -4,7 +4,7 @@
 
 20396 日常版（[20396 Everyday Muse](https://github.com/Q20396/20396-everyday-muse)）的工程搭档。日常版管生活判断，本技能只在写代码、改项目、跑长任务时加载。
 
-当前版本：v0.2.0-beta4（2026-12-25，beta，未发正式 Release）
+当前版本：v0.2.0-beta5（2026-12-26，beta，未发正式 Release）
 
 **Install in one sentence** — paste this to your Muse:
 
